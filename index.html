@@ -11,42 +11,70 @@
         <nav>
             <div class="navbar">
                 <div class="logo">
-                    <img src="./assets/logo.png" alt="logo" >
+                    <img src="./assets/logo.png" alt="logo">
                 </div>
                 <ul class="menu">
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">About</a></li>
-                    <li><a href="#"> Skill</a></li>
-                    <li><a href="#">Project</a></li>
-                    <li><a href="#">Contact</a></li>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skill</a></li>
+                    <li><a href="#project">Project</a></li>
+                    <li><a href="#contact">Contact</a></li>
                     <li><a href="#">Download My CV</a></li>
                 </ul>
                 <div class="search-box">
-                <input type="text" placeholder="Search...">
-                <a href="#"><i class="fas fa-search"></i></a>
-            </div>
+                    <input type="text" placeholder="Search...">
+                    <a href="#"><i class="fas fa-search"></i></a>
+                </div>
             </div>
         </nav>
-        <div class="content">
+
+        <div id="home" class="content">
             <div class="text-content">
-                <div class="text">Hello, It's Me </div>
+                <div class="text">Hello, It's Me</div>
                 <div class="name">Muhammad Daffa Yunus</div>
                 <div class="job">
                     <span>And, I'm a </span>
                     <div class="typing-text">
-                        <span> 5th Semester Student At Gunadarma</span>
+                        <span>5th Semester Student At Gunadarma</span>
                     </div>
                 </div>
                 <div class="buttons">
-                    <button>About Me</button>
-                    <button>Skill</button>
+                    <button href="#about" class="btn">About Me</button>
+                    <button href="#skills" class="btn">Skill</button>
                 </div>
             </div>
-        </div>
-        <div class="foto_deff">
-            <img src="assets/foto_cv-removebg-preview.png" alt="foto">
+            <div class="foto_deff">
+                <img src="assets/foto_cv-removebg-preview.png" alt="foto">
+            </div>
         </div>
     </header>
+
+    <body>
+        <section id= "about" class="about">
+            <div class="body-content">
+                <h2>About Me</h2>
+                    <p>
+                        Halo! Saya <strong>Muhammad Daffa Yunus</strong>, mahasiswa Sistem Informasi di 
+                        Universitas Gunadarma yang tertarik pada pengembangan web dan AI/Machine Learning. 
+                        Saya senang membangun aplikasi web interaktif dan terus belajar tentang 
+                        machine learning serta pengembangan DApps.
+                    </p>
+            </div>
+        </section>
+
+    
+        <section id="about" class="skills">
+            <div class="body-content">
+                <h2>My Skills</h2>
+                    <ul>
+                        <li><strong>Frontend:</strong> HTML, CSS, JavaScript, React.js</li>
+                        <li><strong>Backend:</strong> PHP (Laravel), Python (Flask)</li>
+                        <li><strong>AI & ML:</strong> Python (Pandas, Scikit-learn, TensorFlow)</li>
+                        <li><strong>Tools:</strong> GitHub</li>
+                    </ul>
+            </div>
+        </section>
+    </body>
     
 </body>
 </html>
