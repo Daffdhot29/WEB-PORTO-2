@@ -13,7 +13,8 @@ header {
 }
 
 header nav { 
-    position: fixed;
+    position: sticky;
+    z-index: 999;
     left: 0;
     top: 0;
     width: 100%;
@@ -25,6 +26,7 @@ nav .navbar {
     align-items: center;
     justify-content: space-between;
     margin: 20px auto 20px auto;
+    position: fixed;
 }
 
 nav .navbar .logo { 
@@ -126,7 +128,7 @@ nav .navbar .logo {
         width: 0ch;
     }
     50% { 
-        width: 53ch;
+        width: 43ch;
     }
     100% { 
         width: 0ch;
@@ -157,4 +159,12 @@ nav .navbar .logo {
 
 .content .buttons button:hover { 
     transform: scale(0.98);
+}
+
+header .foto_deff { 
+    position : absolute;
+    right : 80px;
+    bottom : 0;
+    height : 95%;
+
 }
